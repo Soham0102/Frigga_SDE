@@ -1,0 +1,74 @@
+/* Every colour in the app comes from here; dark mode only replaces these values. */
+:root {
+  color-scheme: light;
+  --brand: #e7000b;
+  --brand-hover: #c90009;
+  --page: #f8fafc;
+  --surface: #ffffff;
+  --surface-sunken: #f4f4f5;
+  --border: #e4e7ec;
+  --border-strong: #d0d5dd;
+  --text: #0a0a0a;
+  --text-secondary: #3f3f46;
+  --text-muted: #62626b;
+
+  --good: #067a3e;
+  --good-soft: #e7f6ed;
+  --good-border: #a6dfbd;
+  --warning: #9a5500;
+  --warning-soft: #fef3e0;
+  --warning-border: #f5cf94;
+  --bad: #c8000a;
+  --bad-soft: #fdecec;
+  --bad-border: #f7b9bc;
+
+  /* Order checked for colour-blind safe neighbours. */
+  --chart-orange: #ea8a0c;
+  --chart-red: #e5484d;
+  --chart-blue: #0c8ee0;
+  --chart-teal: #0f9d8a;
+  --chart-violet: #6d5ef6;
+  --chart-pink: #d6409f;
+  --chart-slate: #8a94a6;
+
+  --radius: 10px;
+  --radius-small: 6px;
+  --shadow-card: 0 1px 2px rgb(16 24 40 / 5%);
+  --shadow-raised: 0 1px 3px rgb(16 24 40 / 14%);
+  --shadow-modal: 0 20px 50px rgb(16 24 40 / 22%);
+  --sidebar-width: 216px;
+}
+
+/* screen only: a report printed from dark mode must not waste ink on a black page. */
+@media screen {
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --page: #0c0c0e;
+    --surface: #141416;
+    --surface-sunken: #202024;
+    --border: #2a2a2f;
+    --border-strong: #3d3d44;
+    --text: #f5f5f6;
+    --text-secondary: #d1d1d6;
+    --text-muted: #a0a0aa;
+
+    --good: #4cc98a;
+    --good-soft: #11291d;
+    --good-border: #1f5239;
+    --warning: #eeb04f;
+    --warning-soft: #2e210d;
+    --warning-border: #5e4418;
+    --bad: #ff7b80;
+    --bad-soft: #331417;
+    --bad-border: #6b2329;
+
+    --chart-orange: #d98a00;
+    --chart-red: #e23d57;
+    --chart-teal: #17ab93;
+    --chart-violet: #7b6cf6;
+
+    --shadow-card: none;
+    --shadow-raised: 0 1px 3px rgb(0 0 0 / 60%);
+    --shadow-modal: 0 20px 50px rgb(0 0 0 / 70%);
+  }
+}
