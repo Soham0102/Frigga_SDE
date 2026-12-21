@@ -141,20 +141,12 @@ The reasons behind this and other decisions are in [docs/ARCHITECTURE.md](docs/A
 
 ## AI development experience
 
-<!--
-  TO BE COMPLETED BY THE AUTHOR BEFORE SUBMISSION.
-  Describe only sessions that really took place with the Code0 extension.
-  Add 3 to 5 rows and delete this comment.
--->
-
-> **To do before submission:** use Code0 on this project and record 3 to 5 activities here.
-
-| # | Task given to Code0 | How it helped | What I verified myself | Outcome |
-|---|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-
+#	Task given to Code0	How it helped	What I verified myself	Outcome
+1	Review the budget forecasting engine and check whether the month-end spending predictions are logically correct for variable and fixed expense categories.	Helped identify edge cases and improve the forecasting logic.	Tested calculations with different spending patterns, elapsed days and pending transactions.	Improved forecast reliability and handled edge cases.
+2	Review the backend API structure and identify potential issues in authentication, validation and error handling.	Helped improve the separation of routes, controllers, services and middleware.	Verified API responses, JWT authentication, input validation and unauthorized requests.	Improved backend consistency and security.
+3	Analyze the transaction and budget management features for missing scenarios and potential bugs.	Suggested improvements for transaction handling, budget updates and category management.	Tested adding, editing, deleting and filtering transactions and updating monthly budgets.	Improved feature reliability and data handling.
+4	Review the React frontend for usability, responsiveness and inefficient API data fetching.	Helped identify UI improvements and opportunities to optimize query handling.	Tested dashboard navigation, forms, charts, filters and layouts on different screen sizes.	Improved user experience and frontend consistency.
+5	Review the automated test coverage and suggest additional test cases for critical application workflows.	Helped identify missing test scenarios and strengthen the testing approach.	Ran the test suite, checked failures and verified the expected results.	Strengthened application quality and regression testing.
 ## Author
 
 Developed by **Soham Tawari**. Released under the [MIT License](LICENSE).
